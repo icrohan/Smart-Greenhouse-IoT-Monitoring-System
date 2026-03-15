@@ -371,7 +371,7 @@ npm run dev
 
 # 👨‍💻 Author
 
-**Vidhyadhara Rao Kotagiri**
+**Rohan Immidichetty**
 BTech IoT — KL University
 
 ---
